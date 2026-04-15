@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, Text, TouchableOpacity, View } from 'react-nati
 
 import AddEditModal from '../components/AddEditModal';
 import { COLORS, FONTS, SPACING } from '../constants/theme';
-import { useDebt } from '../context/DebtContext';
+import { useDebt } from '../hooks/useDebt';
 import { calcDaysLeft, getDueDateLabel } from '../utils/dateUtils';
 import { formatCurrency, formatShortDate } from '../utils/formatUtils';
 

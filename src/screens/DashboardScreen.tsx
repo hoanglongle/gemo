@@ -15,7 +15,7 @@ import NotificationBar from '../components/NotificationBar';
 import StatGrid from '../components/StatGrid';
 import SummaryCard from '../components/SummaryCard';
 import { COLORS, SPACING } from '../constants/theme';
-import { useDebt } from '../context/DebtContext';
+import { useDebt } from '../hooks/useDebt';
 
 export default function DashboardScreen() {
   const {

@@ -4,7 +4,7 @@ import * as Notifications from 'expo-notifications';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
-import { DebtProvider } from './src/context/DebtContext';
+import { DebtProvider } from './src/hooks/useDebt';
 import BottomTabNavigator from './src/navigation/BottomTabNavigator';
 import { COLORS } from './src/constants/theme';
 import { RootTabParamList } from './src/types';

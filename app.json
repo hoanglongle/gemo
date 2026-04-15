@@ -4,8 +4,11 @@
     "slug": "gemo",
     "version": "1.0.0",
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "dark",
     "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
       "backgroundColor": "#0f0f1a"
     },
     "plugins": [
@@ -13,6 +16,11 @@
     ],
     "android": {
       "package": "com.gamistudio.gemo",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f0f1a"
+      },
       "permissions": [
         "android.permission.POST_NOTIFICATIONS"
       ]
@@ -21,6 +29,11 @@
       "bundleIdentifier": "com.gamistudio.gemo",
       "infoPlist": {
         "NSUserNotificationUsageDescription": "Gemo uses notifications to remind you before your debt due dates."
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e73bc79c-efc9-4780-9bf7-835d65f16ae6"
       }
     }
   }

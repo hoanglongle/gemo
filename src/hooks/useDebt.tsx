@@ -2,9 +2,9 @@ import { createContext, ReactNode, useCallback, useContext, useEffect, useMemo, 
 import uuid from 'react-native-uuid';
 
 import { Debt, DebtCategory, DebtInput, NotificationInfo } from '../types';
+import { requestPermissions, rescheduleAll } from '../services/notificationService';
+import { loadDebts, saveDebts } from '../services/storageService';
 import { calcDaysLeft, calcStatus } from '../utils/dateUtils';
-import { requestPermissions, rescheduleAll } from '../utils/notificationUtils';
-import { loadDebts, saveDebts } from '../utils/storageUtils';
 
 interface DebtContextValue {
   debts: Debt[];

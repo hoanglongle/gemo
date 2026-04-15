@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 
 import { COLORS, SPACING } from '../constants/theme';
-import { useDebt } from '../context/DebtContext';
+import { useDebt } from '../hooks/useDebt';
 import { Debt } from '../types';
 import { formatCurrency, parseCurrencyInput } from '../utils/formatUtils';
 

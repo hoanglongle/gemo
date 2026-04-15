@@ -12,7 +12,7 @@ import AddEditModal from '../components/AddEditModal';
 import DebtCard from '../components/DebtCard';
 import PaymentModal from '../components/PaymentModal';
 import { COLORS, SPACING } from '../constants/theme';
-import { useDebt } from '../context/DebtContext';
+import { useDebt } from '../hooks/useDebt';
 import { Debt, DebtStatus } from '../types';
 
 type FilterStatus = 'all' | DebtStatus;
