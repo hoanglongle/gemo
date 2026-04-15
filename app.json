@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Gemo",
+    "slug": "gemo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0f0f1a"
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "android": {
+      "package": "com.gamistudio.gemo",
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.gamistudio.gemo",
+      "infoPlist": {
+        "NSUserNotificationUsageDescription": "Gemo uses notifications to remind you before your debt due dates."
+      }
+    }
+  }
+}
